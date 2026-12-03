@@ -15,7 +15,29 @@
 .artist-art{position:relative;min-height:260px;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:linear-gradient(140deg,#2b4862,#46345b);display:grid;place-items:center}
 .artist-art .record{font-size:90px;opacity:.68}
 .artist-feature .artist-art img{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;border-radius:0;background:transparent}
-</style></head><body>
+</style>
+<!-- FanVault Open Web analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-570B05TLW2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-570B05TLW2', {
+    allow_google_signals: false,
+    allow_ad_personalization_signals: false
+  });
+  document.addEventListener('click', function(event) {
+    const link = event.target.closest && event.target.closest('a[href]');
+    if (link && link.href === 'https://dropline-five.vercel.app/#/drop/a3390d20-3dcf-4596-9dfc-7ccd69fd517a') {
+      gtag('event', 'join_drop_click', {
+        send_to: 'G-570B05TLW2',
+        link_url: link.href,
+        transport_type: 'beacon'
+      });
+    }
+  });
+</script>
+</head><body>
 <header class="nav"><div class="wrap navinner"><a class="brand" href="https://fanvault.live">FanVault<b>.</b>Live</a><nav aria-label="Page sections" class="links"><a href="#open-web">Open Web Experiments</a><a href="#andy">Andy Koh</a><a href="#create">Create a Drop</a><a href="#explore">Explore</a><a href="https://github.com/FanVaultLive/fanvaultlive.github.io">GitHub Library</a></nav></div></header>
 <main>
 <div class="hero"><div class="wrap herogrid"><div><div class="eyebrow">The open web publishing playground</div><h1>One little dot.<br/><span>A whole world.</span></h1><p class="lead">Welcome to FanVault’s open-web experiments — exploring how music, stories, art and collectible cards can travel beyond a single platform. Explore a real artist, browse an experiment, or plan your own FanVault drop.</p><p class="subtitle">Our playful story began with Mr. Dot and Pixel. Today, we are testing how independent publications can connect with FanVault.</p><div class="actions"><a class="button primary" href="#open-web">Follow the experiment ↓</a><a class="button" href="#andy">Meet our featured artist ↓</a><a class="button" href="https://fanvault.live">Collect on FanVault ↗</a></div></div><div aria-hidden="true" class="orb"><div class="dot">●</div><i class="fish">🐟</i><i class="star">✨</i><i class="notes">🎶</i></div></div></div>

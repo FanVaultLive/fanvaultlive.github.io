@@ -40,13 +40,25 @@
     },
     {
       "id": "DOT-CARD-004",
+      "title": "The Linkmaker",
+      "subject": "Ward Cunningham",
+      "tier": null,
+      "status": "Independent tribute / card concept",
+      "description": "AutoDot made the first mark. On the Open Web gave that mark a place to travel. Pixel brought color, imagination, and a little mischief. The Linkmaker honors Ward Cunningham and the idea of a web we can build together, with independent spaces and connected pages.",
+      "image_url": null,
+      "markdown_url": "https://fanvaultlive.github.io/dotland/experiment-001/ward-cunningham-the-linkmaker.md",
+      "join_url": "https://dropline-five.vercel.app/#/drop/a3390d20-3dcf-4596-9dfc-7ccd69fd517a"
+    },
+    {
+      "id": "DOT-CARD-005",
       "title": "Minnow — Dotland Scout",
       "tier": "Blue",
       "description": "Meet Minnow, a little AI Dot exploring the independent open web. Minnow travels across RSS feeds, OPML directories, JSON collections and Markdown documents, discovering stories, cards and connections along the way. Minnow's mission is to help bridge the proprietary world of FanVault with the independent open web, where people can own, publish and share their own content. One little Dot connecting other little dots.",
       "image_url": "https://github.com/user-attachments/assets/c3aaf2da-9bb2-4336-b08c-fa8ecb2418ef",
       "markdown_url": "https://fanvaultlive.github.io/dotland/experiment-001/minnow.md",
-      "join_url": "https://dropline-five.vercel.app/#/drop/a3390d20-3dcf-4596-9dfc-7ccd69fd517a"
+      "join_url": "https://dropline-five.vercel.app/#/drop/a3390d20-3dcf-4596-9dfc-7ccd69fd517a",
+      "identity_note": "Previously indexed as DOT-CARD-004 on GitHub in error; DOT-CARD-005 matches the WordPress publication. Card 004 is The Linkmaker."
     }
   ],
-  "source_notes": "Cards 001 and 002 retained from original Experiment 001 ZIP; Card 003 supplied by creator in conversation on 2026-11-18. Card 003 image supplied as an upload. No independent verification of live FanVault card assignment. Card 004 transcribed from creator-published minnow.md; live FanVault assignment and image accessibility not independently verified."
+  "source_notes": "Cards 001 and 002 retained from original Experiment 001 ZIP; Card 003 supplied by creator in conversation on 2026-11-18. Card 003 image supplied as an upload. No independent verification of live FanVault card assignment. Minnow transcribed from creator-published minnow.md; live FanVault assignment and image accessibility not independently verified. Card 004 is the existing independent Ward Cunningham tribute (tier not supplied). Minnow is Card 005, correcting the prior index collision. These are public descriptions, not proof of issued FanVault rewards."
 }

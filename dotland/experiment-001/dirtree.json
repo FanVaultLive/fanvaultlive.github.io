@@ -23,6 +23,19 @@
       "id": "DOT-CARD-003",
       "title": "Pixel",
       "tier": "Red"
+    },
+    {
+      "id": "DOT-CARD-004",
+      "title": "The Linkmaker",
+      "tier": null,
+      "status": "Independent tribute / card concept",
+      "markdown_url": "https://fanvaultlive.github.io/dotland/experiment-001/ward-cunningham-the-linkmaker.md"
+    },
+    {
+      "id": "DOT-CARD-005",
+      "title": "Minnow — Dotland Scout",
+      "tier": "Blue",
+      "markdown_url": "https://fanvaultlive.github.io/dotland/experiment-001/minnow.md"
     }
   ],
   "note": "Experimental, self-declared directory metadata. No identity verification, automatic federation, or synchronization."

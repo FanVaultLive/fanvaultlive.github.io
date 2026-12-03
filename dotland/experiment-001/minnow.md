@@ -5,13 +5,15 @@
 **Document type:** Card
 **Status:** Experiment
 
-## CARD 004
+## CARD 005
 
-**Card ID:** DOT-CARD-004
+**Card ID:** DOT-CARD-005
 **Title:** Minnow — Dotland Scout
 **Tier:** Blue
 **Deck:** Automation Deck
 **Date:** December 2, 2026
+
+*Editorial correction: this card was initially indexed on GitHub as 004. Its collection ID is 005; Card 004 is The Linkmaker.*
 
 **Image:**
 

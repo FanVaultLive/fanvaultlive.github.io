@@ -15,6 +15,10 @@
       <outline text="Pixel" cardId="DOT-CARD-003" tier="Red" imageTitle="I know it should be red!" imageUrl="https://github.com/user-attachments/assets/849b0ba2-7ffa-43dc-ad34-5447033df822">
         <outline text="There is something about a three-card draw. I'm not sure what it is, but Dotland is built on it. This is the third card, published openly through WordPress and then processed using AI and FanVault to produce both a private and public experience." />
       </outline>
+      <outline text="Minnow — Dotland Scout" type="link" url="https://fanvaultlive.github.io/dotland/experiment-001/minnow.md" cardId="DOT-CARD-004" tier="Blue" imageUrl="https://github.com/user-attachments/assets/c3aaf2da-9bb2-4336-b08c-fa8ecb2418ef">
+        <outline text="Meet Minnow, a little AI Dot exploring the independent open web. Minnow travels across RSS feeds, OPML directories, JSON collections and Markdown documents, discovering stories, cards and connections along the way. Minnow's mission is to help bridge the proprietary world of FanVault with the independent open web, where people can own, publish and share their own content. One little Dot connecting other little dots." />
+        <outline text="JOIN DROP" type="link" url="https://dropline-five.vercel.app/#/drop/a3390d20-3dcf-4596-9dfc-7ccd69fd517a" />
+      </outline>
     </outline>
   </body>
 </opml>

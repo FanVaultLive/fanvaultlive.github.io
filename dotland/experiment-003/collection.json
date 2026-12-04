@@ -1,0 +1,74 @@
+{
+  "title": "Connecting the Dots",
+  "artist": "The Little Dots (fictional)",
+  "experiment": "003",
+  "publication_status": "local demonstration; proposed hosting URL not verified",
+  "baseUrl": "https://fanvaultlive.github.io/dotland/experiment-003/",
+  "items": [
+    {
+      "title": "Welcome",
+      "path": "welcome.md",
+      "url": "https://fanvaultlive.github.io/dotland/experiment-003/welcome.md"
+    },
+    {
+      "title": "The music",
+      "path": "track-list.md",
+      "url": "https://fanvaultlive.github.io/dotland/experiment-003/track-list.md"
+    },
+    {
+      "title": "Liner notes",
+      "path": "liner-notes.md",
+      "url": "https://fanvaultlive.github.io/dotland/experiment-003/liner-notes.md"
+    },
+    {
+      "title": "Meet the artist",
+      "path": "artist.md",
+      "url": "https://fanvaultlive.github.io/dotland/experiment-003/artist.md"
+    },
+    {
+      "title": "Artwork gallery",
+      "path": "gallery.md",
+      "url": "https://fanvaultlive.github.io/dotland/experiment-003/gallery.md"
+    },
+    {
+      "title": "Collectible cards",
+      "path": "cards/index.md",
+      "url": "https://fanvaultlive.github.io/dotland/experiment-003/cards/index.md"
+    },
+    {
+      "title": "Card 001 — The First Note",
+      "path": "cards/card-001.md",
+      "url": "https://fanvaultlive.github.io/dotland/experiment-003/cards/card-001.md"
+    },
+    {
+      "title": "Card 002 — Between the Lines",
+      "path": "cards/card-002.md",
+      "url": "https://fanvaultlive.github.io/dotland/experiment-003/cards/card-002.md"
+    },
+    {
+      "title": "Card 003 — Encore",
+      "path": "cards/card-003.md",
+      "url": "https://fanvaultlive.github.io/dotland/experiment-003/cards/card-003.md"
+    },
+    {
+      "title": "Backstage conversation",
+      "path": "backstage/conversation-001.md",
+      "url": "https://fanvaultlive.github.io/dotland/experiment-003/backstage/conversation-001.md"
+    },
+    {
+      "title": "Follow and respond",
+      "path": "follow.md",
+      "url": "https://fanvaultlive.github.io/dotland/experiment-003/follow.md"
+    },
+    {
+      "title": "Credits and provenance",
+      "path": "credits.md",
+      "url": "https://fanvaultlive.github.io/dotland/experiment-003/credits.md"
+    },
+    {
+      "title": "Musician’s guide",
+      "path": "README.md",
+      "url": "https://fanvaultlive.github.io/dotland/experiment-003/README.md"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Digital Album Companion — musician&#x27;s guide | Connecting the Dots</title><link rel="stylesheet" href="style.css"></head><body><header><a href="index.html">FanVault / Open Fandom</a><span>Dotland Experiment 003 · Fictional demo</span></header><main class="wrap"><article class="page"><p><a href="index.html">← Album home</a></p><h1>Digital Album Companion — musician's guide</h1>
+<h2>Start here</h2>
+<ol>
+<li>Extract the ZIP into a folder on your computer. Do not open the HTML directly inside the ZIP.</li>
+<li>Double-click <code>index.html</code> to enjoy the album in your browser. No additional software or login is needed for local reading and listening.</li>
+<li>To edit, use Notepad, <a href="https://notepad-plus-plus.org/">Notepad++</a>, or <a href="https://obsidian.md/download">Obsidian</a>. In Obsidian choose <strong>Open folder as vault</strong>, select the extracted <code>experiment-003</code> folder, and open <code>welcome.md</code>. No plugins are required.</li>
+</ol>
+<h2>Make it your own</h2>
+<p>Replace the fictional artist, album, notes, cards and artwork with your own material. Keep relative links and filenames consistent. Add audio you have permission to distribute. Keep consent and publication decisions separate from the content itself.</p>
+<p>The Markdown files are the editable source. The HTML pages are pre-rendered copies for offline browser reading. Editing Markdown does not automatically update HTML. A small optional Python build utility (<code>build-html.py</code>) regenerates the HTML after text changes; it requires Python and <code>mistune</code> (<code>python -m pip install mistune</code>, then <code>python build-html.py</code>). You can also edit HTML directly, but keep both versions in agreement. If you add entirely new pages, link them from the welcome note.</p>
+<h2>Publish on your own website</h2>
+<p>Copy the extracted <code>experiment-003</code> folder into your GitHub Pages repository, under <code>dotland/</code>, or publish it on any static web host. Review the files, commit and push manually. Do not upload <code>.obsidian</code> settings or private notes. A <code>.gitignore</code> is included for local Obsidian settings.</p>
+<p>The proposed address for our Dotland example is <code>https://fanvaultlive.github.io/dotland/experiment-003/</code>. Nothing has been uploaded as part of preparing this ZIP.</p>
+<p>Once deployed, verify the page and direct Markdown URLs. Open the Markdown URL in <a href="https://demo.bonbonweb.org/">BonBon</a>, subscribe to <code>feed.xml</code> in <a href="https://feedland.com/">FeedLand</a>, and optionally publish an announcement on RSS.chat. If hosting elsewhere, update the absolute URLs in <code>feed.xml</code>, <code>collection.json</code>, <code>collection.opml</code>, <code>.well-known/toc.opml</code>, <code>follow.md</code>, and the build script. Update the provenance hashes after editing; run <code>python build-html.py</code> to regenerate the bundled HTML and hashes. New pages or changed titles also require updating the collection indexes and feed manually.</p>
+<h2>What this is not</h2>
+<p>This is a fictional sample album and portable static bundle, not a live FanVault drop. It has no active JOIN link, account system, rewards, or live conversation thread. Publishing and any RSS.chat posting are separate actions.</p>
+<p><a href="welcome.html">Back to the album</a></p>
+<p><a href="README.md">Original Markdown file</a></p></article><footer>Open Fandom · Your content, your choice. <a href="README.html">Musician’s guide</a> · <a href="credits.html">Credits &amp; provenance</a></footer></main></body></html>

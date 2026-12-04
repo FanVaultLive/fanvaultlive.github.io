@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Connecting the Dots — fictional album companion</title>
+    <link>https://fanvaultlive.github.io/dotland/experiment-003/</link>
+    <description>Sample feed for Dotland Experiment 003; not yet published.</description>
+    <item>
+      <title>Introducing Connecting the Dots</title>
+      <link>https://fanvaultlive.github.io/dotland/experiment-003/welcome.md</link>
+      <guid isPermaLink="true">https://fanvaultlive.github.io/dotland/experiment-003/welcome.md</guid>
+      <description>Fictional demonstration content.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A fictional Backstage conversation</title>
+      <link>https://fanvaultlive.github.io/dotland/experiment-003/backstage/conversation-001.md</link>
+      <guid isPermaLink="true">https://fanvaultlive.github.io/dotland/experiment-003/backstage/conversation-001.md</guid>
+      <description>Fictional demonstration content.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

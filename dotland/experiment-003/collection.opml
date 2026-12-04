@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Connecting the Dots</title>
+  </head>
+  <body>
+    <outline text="Welcome" type="link" url="https://fanvaultlive.github.io/dotland/experiment-003/welcome.md" />
+    <outline text="The music" type="link" url="https://fanvaultlive.github.io/dotland/experiment-003/track-list.md" />
+    <outline text="Liner notes" type="link" url="https://fanvaultlive.github.io/dotland/experiment-003/liner-notes.md" />
+    <outline text="Meet the artist" type="link" url="https://fanvaultlive.github.io/dotland/experiment-003/artist.md" />
+    <outline text="Artwork gallery" type="link" url="https://fanvaultlive.github.io/dotland/experiment-003/gallery.md" />
+    <outline text="Collectible cards" type="link" url="https://fanvaultlive.github.io/dotland/experiment-003/cards/index.md" />
+    <outline text="Card 001 — The First Note" type="link" url="https://fanvaultlive.github.io/dotland/experiment-003/cards/card-001.md" />
+    <outline text="Card 002 — Between the Lines" type="link" url="https://fanvaultlive.github.io/dotland/experiment-003/cards/card-002.md" />
+    <outline text="Card 003 — Encore" type="link" url="https://fanvaultlive.github.io/dotland/experiment-003/cards/card-003.md" />
+    <outline text="Backstage conversation" type="link" url="https://fanvaultlive.github.io/dotland/experiment-003/backstage/conversation-001.md" />
+    <outline text="Follow and respond" type="link" url="https://fanvaultlive.github.io/dotland/experiment-003/follow.md" />
+    <outline text="Credits and provenance" type="link" url="https://fanvaultlive.github.io/dotland/experiment-003/credits.md" />
+    <outline text="Musician’s guide" type="link" url="https://fanvaultlive.github.io/dotland/experiment-003/README.md" />
+  </body>
+</opml>

@@ -14,9 +14,18 @@ for f in sorted(p.rglob('*.md')):
  f.with_suffix('.html').write_text(shell(title,f'<article class="page"><p><a href="{prefix}index.html">← Album home</a></p>{body}<p><a href="{f.name}">Original Markdown file</a></p></article>',prefix),encoding='utf-8')
 # read titles and album details from welcome source; update hero description here for a fully customized site
 welcome=(p/'welcome.md').read_text(encoding='utf-8').splitlines(); title=welcome[0].lstrip('# '); subtitle=next((l.strip('*') for l in welcome if l.startswith('**')), 'Digital Album Companion'); intro=next((l for l in welcome[1:] if l and not l.startswith(('#','*','!','-'))),'Explore the album.')
+# Use the first local Markdown image in welcome.md as the album cover.
+cover='images/cover.svg'
+cover_alt='Album cover'
+for line in welcome:
+ match=re.fullmatch(r'\s*!\[([^\]]*)\]\((images/[A-Za-z0-9._/-]+)\)\s*',line)
+ if match:
+  candidate=(p/match[2]).resolve()
+  if candidate.is_relative_to((p/'images').resolve()) and candidate.is_file():
+   cover=match[2]; cover_alt=match[1] or 'Album cover'; break
 nav=[('01','The music','Three original playable sketches.','track-list.html'),('02','Liner notes','The story behind the album.','liner-notes.html'),('03','Meet the artist','Meet the fictional band.','artist.html'),('04','Artwork gallery','Original illustrations and album art.','gallery.html'),('05','Collectible cards','Three portable sample cards.','cards/index.html'),('06','Backstage','An imagined artist–fan conversation.','backstage/conversation-001.html'),('07','Follow and respond','RSS, BonBon and conversation links.','follow.html'),('08','Credits','Sources and file integrity.','credits.html'),('09','Make it yours','A guide for musicians and creators.','README.html')]
 tiles=''.join(f'<a class="tile" href="{u}"><small>{n} /</small><h3>{t}</h3><p>{d}</p></a>' for n,t,d,u in nav)
-body=f'<section class="hero"><img src="images/cover.svg" alt="Album cover"><div><div class="kicker">Digital album companion · 003</div><h1>{html.escape(title)}</h1><p class="lead">{html.escape(subtitle)}</p><p>{html.escape(intro)}</p><a class="button" href="track-list.html">Explore the music →</a><audio controls preload="metadata" src="music/01-one-little-dot.mp3"></audio><p class="notice">Track 01 · One Little Dot · original sample</p></div></section><h2>Inside the album</h2><div class="tiles">{tiles}</div>'
+body=f'<section class="hero"><img src="{html.escape(cover, quote=True)}" alt="{html.escape(cover_alt, quote=True)}"><div><div class="kicker">Digital album companion · 003</div><h1>{html.escape(title)}</h1><p class="lead">{html.escape(subtitle)}</p><p>{html.escape(intro)}</p><a class="button" href="track-list.html">Explore the music →</a><audio controls preload="metadata" src="music/01-one-little-dot.mp3"></audio><p class="notice">Track 01 · One Little Dot · original sample</p></div></section><h2>Inside the album</h2><div class="tiles">{tiles}</div>'
 (p/'index.html').write_text(shell(title,body),encoding='utf-8')
 files={str(f.relative_to(p)):hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(p.rglob('*')) if f.is_file() and f.name!='provenance.json' and not any(x in ('.obsidian','.trash','__pycache__') for x in f.relative_to(p).parts)}
 (p/'provenance.json').write_text(json.dumps({'experiment':'003','prepared':'2026-12-04','status':'fictional demonstration, not an issued collectible or recording','hash_algorithm':'SHA-256','note':'Integrity of packaged files only; no independent authorship or rights verification. Manifest excludes itself.','files':files},indent=2)+'\n',encoding='utf-8')

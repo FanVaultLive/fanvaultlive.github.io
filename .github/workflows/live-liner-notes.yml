@@ -25,12 +25,14 @@ jobs:
           ref: main
       - name: Install Markdown renderer
         run: python3 -m pip install mistune==3.1.3
+      - name: Localize pasted images
+        run: python3 dotland/experiment-003/localize-images.py
       - name: Generate HTML
         run: python3 dotland/experiment-003/build-html.py
       - name: Commit generated pages
         run: |
           set -euo pipefail
-          git add -- ':(glob)dotland/experiment-003/**/*.html' dotland/experiment-003/provenance.json
+          git add -- ':(glob)dotland/experiment-003/**/*.html' dotland/experiment-003/provenance.json ':(glob)dotland/experiment-003/**/*.md' dotland/experiment-003/images/
           if git diff --cached --quiet; then
             echo 'No changes.'
             exit 0

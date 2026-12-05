@@ -4,7 +4,7 @@ This is a great place to talk about your background and the things you want your
 
 
 
-<img width="359" height="622" alt="TakinglongwayGOLD" src="https://github.com/user-attachments/assets/403ed40d-6d63-41a2-8072-f037b189009b" />
+![TakinglongwayGOLD](images/github-07a656dad4c4de70cbc4cfbaf4434967739d3e846e0168218c36b1685adfc2d2.jpg)
 
 
 

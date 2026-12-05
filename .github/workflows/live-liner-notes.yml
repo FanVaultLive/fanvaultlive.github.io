@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - 'dotland/experiment-003/**/*.md'
+      - 'dotland/experiment-003/build-html.py'
+      - 'dotland/experiment-003/localize-images.py'
       - '.github/workflows/live-liner-notes.yml'
   workflow_dispatch:
 

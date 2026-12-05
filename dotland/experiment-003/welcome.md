@@ -4,7 +4,7 @@
 
 An imaginary band, a real portable collection. Put on the music, look through the artwork and discover the stories behind the songs. This is a demonstration of Open Fandom, not a commercial album or a live FanVault drop.
 
-<img width="1000" height="500" alt="Taking the Long Way_ Roadside Reverie" src="https://github.com/user-attachments/assets/efc2f2aa-1f0c-489b-8296-bb9cfcd1dbef" />
+![Taking the Long Way_ Roadside Reverie](images/github-8ec3dbf17a0c09e1676f7b7d60110f45765ca6aa620a93a7c1ba8f2712fc3290.png)
 
 
 ## Explore the album

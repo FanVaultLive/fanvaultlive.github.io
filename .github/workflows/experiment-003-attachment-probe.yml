@@ -1,0 +1,23 @@
+name: Experiment 003 attachment probe
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/experiment-003-attachment-probe.yml'
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Download and verify public image without credentials
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --location --max-redirs 5 --proto '=https' --proto-redir '=https' --max-time 45 --max-filesize 20000000 -o /tmp/attachment-probe 'https://github.com/user-attachments/assets/5d1da001-a016-40f9-b542-4bfe615f3868'
+          mime=$(file --brief --mime-type /tmp/attachment-probe)
+          echo "MIME: $mime"
+          case "$mime" in image/png|image/jpeg|image/webp|image/gif) ;; *) exit 1 ;; esac
+          wc -c /tmp/attachment-probe
+          sha256sum /tmp/attachment-probe

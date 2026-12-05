@@ -5,8 +5,6 @@
   "hash_algorithm": "SHA-256",
   "note": "Integrity of packaged files only; no independent authorship or rights verification. Manifest excludes itself.",
   "files": {
-    ".gitignore": "de562f6ae00270035de3e72739656adf40163801517a4ef8ab4244c81eb7bd78",
-    ".well-known/toc.opml": "014c93bcf1fbc34c437961b5dd9ffe1c49c91aa590ddfd02ff06bc5740d7da73",
     "README.html": "0165ac482fc9591730865ea424716164d2f130a959e0b03b9c81ac795d89ca7f",
     "README.md": "8a7b2a67ec40d3859f030eeb3822b005d2fef560f7ced4c3e1594385a66ccd05",
     "artist.html": "98739c3e012ff93b24e57e2edd051cb4fcbf1b78302edb04e3871c827390807f",

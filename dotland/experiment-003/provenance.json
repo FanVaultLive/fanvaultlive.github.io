@@ -5,8 +5,8 @@
   "hash_algorithm": "SHA-256",
   "note": "Integrity of packaged files only; no independent authorship or rights verification. Manifest excludes itself.",
   "files": {
-    "README.html": "10b7947a750b64cec4de6af51b1cb9fe82e31d80f1dcbbfa66ae2e664b38ca39",
-    "README.md": "21fce8ce817a253dd12095737959743b35927dc4140edf4544776153c5a423ae",
+    "README.html": "cdd73b01b80b062cd5d5032ac06651afebc0ae4d23d791403c473b6744d34995",
+    "README.md": "4df713ad7af2e2752e03ebb649b930602d6abcfc3d7e7e87b349fce618ef4ec1",
     "artist.html": "98739c3e012ff93b24e57e2edd051cb4fcbf1b78302edb04e3871c827390807f",
     "artist.md": "3446f38c799dc9af44f39696dffce0f1a9cd2a12e62c94fc834e05de32b7755d",
     "backstage/conversation-001.html": "f58c91c0966df24a5db953ccb5d44870d8d19efd7db43b366385aef26dcd173a",

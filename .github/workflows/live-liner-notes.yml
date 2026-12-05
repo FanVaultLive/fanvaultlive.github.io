@@ -1,0 +1,41 @@
+name: Regenerate Live Liner Notes
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'dotland/experiment-003/**/*.md'
+      - '.github/workflows/live-liner-notes.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-liner-notes-003
+  cancel-in-progress: false
+
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Install Markdown renderer
+        run: python3 -m pip install mistune==3.1.3
+      - name: Generate HTML
+        run: python3 dotland/experiment-003/build-html.py
+      - name: Commit generated pages
+        run: |
+          set -euo pipefail
+          git add -- ':(glob)dotland/experiment-003/**/*.html' dotland/experiment-003/provenance.json
+          if git diff --cached --quiet; then
+            echo 'No changes.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Regenerate Experiment 003 HTML'
+          git push origin HEAD:main

@@ -1,5 +1,17 @@
 # Digital Album Companion — musician's guide
 
+## Introduction
+
+Imagine a system where muscian could get an example of electronic liner notes for song or album.  ANd then compose and edit using Obsidian or notepad++ and publish and maintain web site for fans to follow and participate using the open web.
+
+This technically will work but once implemented with use of AI templates most of the work of importing/exporting could be automated.   This web site is generated using AI and installed on github address
+
+1.  Chatgpt is integrated with github.
+2.  With downloaded template from Fanvault the zip file is customized to creator specification
+3.  Github publishes and using Github Actions .md editing can automatically regenerate html.
+4.  
+
+
 ## Start here
 
 1. Extract the ZIP into a folder on your computer. Do not open the HTML directly inside the ZIP.

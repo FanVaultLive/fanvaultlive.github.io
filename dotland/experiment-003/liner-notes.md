@@ -6,7 +6,7 @@ Live liner notes is a way for a musician to bundle and experience for audience u
 
 The companion is part of the idea. An album need not be only a playlist. It can be a place to explore the people, stories and artwork surrounding the music — and a starting point for a conversation that lives beyond the release.  Using open web concepts.
 
-![CD Image 2](https://github.com/user-attachments/assets/5d1da001-a016-40f9-b542-4bfe615f3868)
+![CD Image 2](images/github-097232c25b90115cc97cd73e370824ce85d1d945694f0f2fe4dd8e019884e3f8.jpg)
 
 
 [Meet the artist](artist.md) · [The music](track-list.md) · [Back to the album](welcome.md)

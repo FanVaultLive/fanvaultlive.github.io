@@ -36,7 +36,7 @@ Exploring how musicians can create, maintain and independently publish digital a
 
 https://fanvaultlive.github.io/dotland/experiment-003/
 
-**FanVault.Live — Bringing Fandom to Life**
+**FanVault.Live supports Open Fandom**
 
 FanVault.Live lets musicians match reward tiers in collectible cards to a communication channel called Backstage.  Fans and artist can live chat, voice and real time video with fans.  Backstage 2.0 will allow participants to consent to recording and FanVault.Live will provide a url for playback, sharing and the artist can export file and self-host using github or other hosting provider.
 

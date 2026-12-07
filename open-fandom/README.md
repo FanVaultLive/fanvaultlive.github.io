@@ -24,8 +24,6 @@ With the release of FanVault.Live Backstage, collectible cards can become more t
 
 Our independent, editable Markdown card library, maintained on GitHub.
 
-https://github.com/FanVaultLive/fanvaultlive.github.io/tree/main/open-fandom
-
 **Dotland Experiment 001 — Where It All Began**
 
 Our original experiment in connecting collectible cards across the open web.
@@ -40,14 +38,7 @@ https://fanvaultlive.github.io/dotland/experiment-003/
 
 **FanVault.Live — Bringing Fandom to Life**
 
-https://www.fanvault.live/
+FanVault.Live lets musicians match reward tiers in collectible cards to a communication channel called Backstage.  Fans and artist can live chat, voice and real time video with fans.  Backstage 2.0 will allow participants to consent to recording and FanVault.Live will provide a url for playback, sharing and the artist can export file and self-host using github or other hosting provider.
 
-## Join the Experiment
+[FanVault Live] (https://www.fanvault.live/)
 
-Collect the cards. Discover the pioneers. Explore the possibilities of independent publishing and a more connected fandom.
-
-We're not proposing a new web standard. We're exploring what we can accomplish together using the tools and technologies that already exist.
-
-**Grow Your Own Web.**
-
-We ain't inventing nuttin'. We're connecting the dots. 🔴

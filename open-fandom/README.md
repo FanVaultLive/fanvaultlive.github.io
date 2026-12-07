@@ -14,9 +14,7 @@ Open Fandom is an experiment in connecting independent publishing, collectible c
 
 Our journey began with one little dot. Could a collectible card travel across the web using Markdown, RSS, JSON, OPML, GitHub, FeedLand and BonBon — and bring someone back into FanVault.Live?
 
-Our first experiment attracted a new participant. Now we're taking the next step.
-
-With the release of FanVault.Live Backstage, collectible cards can become more than digital keepsakes. They can unlock opportunities for direct conversations through live text, voice and video.
+With the release of FanVault.Live Backstage, collectible cards can become more than digital keepsakes. They can unlock opportunities for direct conversations through live text, voice and video.  These conversations can be extended outside FanVault using the open web.
 
 ## Explore Our Open Web Experiments
 

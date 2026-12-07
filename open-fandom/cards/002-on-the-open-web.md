@@ -3,7 +3,7 @@ Card ID: DOT-CARD-002
 Title: On the Open Web
 Image: Small Worlds
 
-<img width="1072" height="541" alt="Sunset in the Dotland Creative Hub" src="https://github.com/user-attachments/assets/d86f5988-5e6b-4c0f-971a-32108213a7b3" />
+<img width="772" height="341" alt="Sunset in the Dotland Creative Hub" src="https://github.com/user-attachments/assets/d86f5988-5e6b-4c0f-971a-32108213a7b3" />
 
 
 A card can begin as a story, travel across the web, and become part of a collection. A card can start one place and then add images and sounds and memories.

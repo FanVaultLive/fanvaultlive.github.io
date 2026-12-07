@@ -1,10 +1,7 @@
 ** 003**
 Card ID: DOT-CARD-003
 Title: Pixel
-Tier: Red
-Image Title: from a merre smidgen
-Image: DotLand Color Drop Celebration
-Display size: 400 × 400
+Image: Captain Dot
 
 <img width="400" height="532" alt="Captain Dot_ Nautical Robot Hero" src="https://github.com/user-attachments/assets/e3b4cbe7-bb8e-459a-993e-3baf14d19528" />
 

@@ -1,8 +1,7 @@
 **CARD 002**
 Card ID: DOT-CARD-002
 Title: On the Open Web
-Tier: Blue
-Image: Mr. Dot — Blue Card
+Image: 
 
 <img width="500" height="500" alt="DotLand Color Drop Celebration" src="https://github.com/user-attachments/assets/7f1a56bf-1f79-4958-b52b-047234d6a9d6" />
 

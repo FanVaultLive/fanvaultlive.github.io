@@ -1,9 +1,9 @@
 **CARD 002**
 Card ID: DOT-CARD-002
 Title: On the Open Web
-Image: 
+Image: Small Worlds
 
-<img width="500" height="500" alt="DotLand Color Drop Celebration" src="https://github.com/user-attachments/assets/7f1a56bf-1f79-4958-b52b-047234d6a9d6" />
+<img width="1072" height="541" alt="Sunset in the Dotland Creative Hub" src="https://github.com/user-attachments/assets/d86f5988-5e6b-4c0f-971a-32108213a7b3" />
 
 
 A card can begin as a story, travel across the web, and become part of a collection. A card can start one place and then add images and sounds and memories.

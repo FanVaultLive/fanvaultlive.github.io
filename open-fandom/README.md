@@ -4,6 +4,10 @@ Title: Open Fandom — Connecting the Dots 🔴
 
 ⛵ This experiment explores whether collectible cards can travel across the open web and be understood by different AI systems and applications. We create a LIVE FanVault Drop, then use a reusable Markdown (`.md`) template to describe its cards, images, and JOIN link. WordLand publishes the document to WordPress, where RSS can distribute it to subscribers. AI tools can retrieve the published document and potentially transform it into Markdown, HTML, JSON, and OPML. **JSON** allows software to understand card information and potentially import it into other applications. **OPML** connects creators, decks, cards, stories, and media into portable, navigable collections. **RSS** announces new collections and can carry a clickable link inviting fans to JOIN the live FanVault Drop. **Our goal is to prove that one published document can power many experiences without requiring a proprietary platform or new database.** *One document. Many interpretations. One Little Dot.* 🔴 https://github.com/FanVaultLive/fanvaultlive.github.io/tree/main/open-fandom
 
+# JOIN FREE DROP (email sign-up below) 
+
+JOIN (https://dropline-five.vercel.app/#/drop/b30406e5-ff1d-4dd6-bff7-a2b0e284ed2d)
+
 # Open Fandom
 
 An independent collection of cards celebrating the people, ideas and technologies of the open web.
